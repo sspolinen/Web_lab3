@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ducky — Demo Site</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header id="site-header" class="site-header">
+		<div class="container header-inner">
+			<a id="site-logo" class="logo" href="index.html" title="Ducky demo">
+				<img src="images/duck.png" alt="Ducky logo" width="120" height="120">
+			</a>
+			<div class="slogan">
+				<h1 class="site-title">Ducky Says</h1>
+				<p class="site-subtitle">Result Higher Profits — demo landing</p>
+			</div>
+
+			<nav id="main-nav" class="main-nav" role="navigation" aria-label="Main navigation">
+				<ul class="nav-list">
+					<li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Questions</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Answers</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Projects</a></li>
+					<li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="site-main">
+		<div class="container main-inner">
+			<section class="hero">
+				<div class="hero-left">
+					<h2 class="hero-title">Welcome to Ducky — a playful demo theme</h2>
+					<p class="hero-text">This is a sample layout reproducing the screenshot: hero image, panels for login, services and testimonials.</p>
+					<ul class="hero-features">
+						<li>Clean block layout</li>
+						<li>HTML5 + external CSS</li>
+						<li>Cross-browser friendly structure</li>
+					</ul>
+				</div>
+				<div class="hero-right">
+					<img src="images/header-bg.jpg" alt="Decorative header background" class="hero-illustration">
+				</div>
+			</section>
+
+			<div class="content-wrap">
+				<section class="content-left">
+					<article class="panel questions">
+						<h3 class="panel-title">Questions</h3>
+						<p>Short intro text for the questions panel. Each panel is a block-level element with its own class.</p>
+						<ul class="qa-list">
+							<li>How does Ducky work?</li>
+							<li>Where to download resources?</li>
+							<li>How to get support?</li>
+						</ul>
+					</article>
+
+					<article class="panel projects">
+						<h3 class="panel-title">Projects</h3>
+						<div class="project-list">
+							<ul>
+								<li>Project Alpha — demo</li>
+								<li>Project Beta — demo</li>
+								<li>UI Redesign — demo</li>
+							</ul>
+						</div>
+					</article>
+				</section>
+
+				<aside class="sidebar-right" role="complementary">
+					<div class="panel login" aria-labelledby="login-heading">
+						<h3 id="login-heading" class="panel-title">Login</h3>
+						<form id="login-form" class="login-form" action="#" method="post" accept-charset="utf-8">
+							<label for="username" class="visually-hidden">Username</label>
+							<input id="username" name="username" type="text" placeholder="Username" required>
+
+							<label for="password" class="visually-hidden">Password</label>
+							<input id="password" name="password" type="password" placeholder="Password" required>
+
+							<div class="login-actions">
+								<button type="submit" class="btn btn-primary">Login</button>
+								<a href="#" class="forgot-link">Forgot password?</a>
+							</div>
+						</form>
+					</div>
+
+					<div class="panel services">
+						<h3 class="panel-title">Services</h3>
+						<ul class="services-list">
+							<li>Performance analysis</li>
+							<li>Consultations</li>
+							<li>Custom solutions</li>
+						</ul>
+					</div>
+
+					<div class="panel testimonials">
+						<h3 class="panel-title">Testimonials</h3>
+						<blockquote class="testimonial">
+							<p>“Excellent theme — clear layout and useful components.”</p>
+							<footer>— A happy user</footer>
+						</blockquote>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</main>
+
+	<footer id="site-footer" class="site-footer">
+		<div class="container footer-inner">
+			<nav class="footer-nav" aria-label="Footer navigation">
+				<ul class="footer-links">
+					<li><a href="#">About</a></li>
+					<li><a href="#">Privacy</a></li>
+					<li><a href="#">Support</a></li>
+					<li><a href="#">Contact</a></li>
+				</ul>
+			</nav>
+			<p class="copyright">© <span class="year">2025</span> Ducky Demo. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="js/script.js" defer></script>
+</body>
+</html>
